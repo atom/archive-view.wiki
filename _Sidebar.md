@@ -51,3 +51,4 @@ module.exports = {
   "main": "./.webpack/main",
   ...
 }
+KaRaTaLaTaY💈 profilini #BIGOLIVE'da ziyaret et! https://slink.bigovideo.tv/REOCsA
